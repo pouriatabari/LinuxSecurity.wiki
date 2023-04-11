@@ -1,1 +1,2 @@
-## In this document we learn, how to capture live traffic of owr organization. please be carful that, place of analyzing server. 
+- ### In this document we learn, how to capture live traffic of own organization. please be carful that, place of analyzing server. 
+- ### if you want using the switch in your organization, please check that port must have monitoring access.
