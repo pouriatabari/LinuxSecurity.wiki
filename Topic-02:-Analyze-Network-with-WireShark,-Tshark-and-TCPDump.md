@@ -1,0 +1,1 @@
+## In this document we learn, how to capture live traffic of owr organization. please be carful that, place of analyzing server. 
