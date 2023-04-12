@@ -2,5 +2,15 @@
 
 ## in this page, you can learn about FreeRadius. if you want to learn more about FreeRadius please following this [link](https://freeradius.org/documentation/).
 
+1. Install FreeRadius:
+```
+yum install freeradius
+```
+2. Validation:
+```
+freeradius -v
+```
+3. path to configuration file is : `/etc/freeradius`
+4. `logdir` parameter and `raddbdir` is important for configuration.
 
 
