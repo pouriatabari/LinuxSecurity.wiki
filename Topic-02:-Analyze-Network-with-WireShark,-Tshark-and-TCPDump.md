@@ -1,6 +1,7 @@
 - ### In this document we learn, how to capture live traffic of own organization. please be carful that, place of analyzing server. 
 - ### if you want using the switch in your organization, please check that port must have monitoring access.
-## WireShark 🦈 
+## 🦈WireShark ![wireshark-logo-FE3D32C8FD-seeklogo com](https://user-images.githubusercontent.com/95964285/231471688-3282b86b-fb15-4740-8038-472c8cdbc360.png)
+
 1. for install Wireshark on Redhat base system:
 ```
 yum install -y wireshark
@@ -29,6 +30,9 @@ sudo setcap cap_net_raw,cap_net_admin+eip /usr/sbin/dumpcap
 ```
 yum install tshark -y
 ```
+
+## TCPDUMP ![Tcpdump libpcap svg](https://user-images.githubusercontent.com/95964285/231471586-d0d073da-3837-46da-acc0-33169c5828c8.png)
+
 6. `tcpdump` is an opensource and commandline tools for capturing traffic. for watching list of NIC which want to capture it, please write the following command:
 ```
 tcpdump -D
