@@ -22,4 +22,4 @@ usermod -a -G wireshark  USER_NAME
 ```
 sudo setcap cap_net_raw,cap_net_admin+eip /usr/sbin/dumpcap
 ```
->if you got an error, please replace `/usr/sbin with `/usr/bin`.
+>if you got an error, please replace `/usr/sbin` with `/usr/bin`.
