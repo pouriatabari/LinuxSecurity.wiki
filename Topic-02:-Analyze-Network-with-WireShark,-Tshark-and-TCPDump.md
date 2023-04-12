@@ -1,5 +1,6 @@
 - ### In this document we learn, how to capture live traffic of own organization. please be carful that, place of analyzing server. 
 - ### if you want using the switch in your organization, please check that port must have monitoring access.
+## WireShark 🦈 
 1. for install Wireshark on Redhat base system:
 ```
 yum install -y wireshark
@@ -36,3 +37,48 @@ tcpdump -D
 ```
 tcpdump -i 1
 ```
+8. if you want to set numer of packet to capture that, you can use the `-c` flag:
+```
+tcpdump -i 1 -c 5
+```
+9. you can use `-A` flag to print each packet (minus its link level header) in ASCII. Handy for capturing web pages:
+```
+tcpdump -i 1 -c 5 -A
+```
+10. you can use `-XX` when parsing and printing, in addition to printing the headers of each packet, print the data of each packet, including its link level header, in hex and ASCII:
+```
+tcpdump -i 1 -c 5 -XX
+```
+11. if you want to write captured packet into the file, please use the `-w` flag:
+```
+tcpdump -i 1 -c 5 -xx -w file1
+```
+12. if you want to capture TCP packet, you can use `tcp` flag:
+```
+tcpdump -i 1 -c 5 -xx tcp
+```
+13. you cant filter packet by destination or source address:
+```
+tcpdump -i 1 -c 5 tcp dst google.com
+```
+14. `tshark` also same as the wireshark but we can use this to command line. for example we want to filter http request packet by `http.request` flag:
+```
+tshark -Y http.request
+```
+15. if you want to filter http request and host header, you can use the following command:
+```
+tshark -Y http.request -T fields -e http.host
+```
+16. or filter destination IP:
+```
+tshark -Y http.request -T fields -e http.host -e ip.dst
+```
+17. or filter user agent by `http.user_agent`:
+```
+tshark -Y http.request -T fields -e http.host -e http.user_agent
+```
+
+
+
+
+### Thanks to read this section :pray:
