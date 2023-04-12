@@ -12,5 +12,14 @@ freeradius -v
 ```
 3. path to configuration file is : `/etc/freeradius`
 4. `logdir` parameter and `raddbdir` is important for configuration.
+5. debug configuration file with the following command:
+```
+freeradius -X
+```
+6. run default test for validation:
+```
+radtest USERNAME PASSWORD IP:PORT NASPORT SECRET
+```
 
+## Thank you for reading this section :pray:
 
