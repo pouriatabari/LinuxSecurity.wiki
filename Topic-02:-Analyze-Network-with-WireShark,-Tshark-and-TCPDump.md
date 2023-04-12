@@ -17,4 +17,9 @@ usermod -a -G wireshark  USER_NAME
 >gpasswd -d USERNAME GROUP_NAME
 >```
 
-3.  
+3. you can use Wireshark with `wireshark` command in the cmdlet.
+4. if you want to add NIC permission to user on Wireshark:
+```
+sudo setcap cap_net_raw,cap_net_admin+eip /usr/sbin/dumpcap
+```
+>if you got an error, please replace `/usr/sbin with `/usr/bin`.
