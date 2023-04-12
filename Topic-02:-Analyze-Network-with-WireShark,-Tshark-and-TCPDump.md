@@ -12,3 +12,9 @@ usermod -a -G wireshark  USER_NAME
 >```
 >usermod -a -G GROUP-1,GROUP-2,GROUP-3 USER_NAME
 >```
+>and if you want to remove user from a group, you can use the following commands:
+>```
+>gpasswd -d USERNAME GROUP_NAME
+>```
+
+3.  
